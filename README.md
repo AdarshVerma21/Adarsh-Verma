@@ -14,9 +14,3 @@
 - **Data & Retrieval:** Vector Databases, Embeddings, RAG Pipelines, Pandas, NumPy
 - **Backend & Web:** FastAPI, Node.js, TypeScript, MERN Stack
 - **Tools:** Git, GitHub, Jupyter, Docker
-
----
-
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AdarshVerma21&show_icons=true&theme=transparent&hide_border=true)
